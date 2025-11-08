@@ -1,0 +1,15 @@
+Django>=4.2
+djangorestframework
+djangorestframework-simplejwt
+channels
+channels-redis
+psycopg2-binary
+drf-spectacular
+openai
+sentence-transformers
+faiss-cpu
+python-dotenv
+requests
+gunicorn
+uvicorn
+django-cors-headers
